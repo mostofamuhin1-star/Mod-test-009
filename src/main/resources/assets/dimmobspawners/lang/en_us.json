@@ -1,0 +1,13 @@
+{
+  "itemGroup.dimmobspawners": "Dimension Mob Spawners",
+  "block.dimmobspawners.mob_spawner_normal": "Mob Spawner Normal",
+  "block.dimmobspawners.mob_spawner_custom": "Mob Spawner Custom",
+  "block.dimmobspawners.mob_spawner_all": "Mob Spawner All",
+  "item.dimmobspawners.spawner_remote": "Spawner Remote",
+  "block.dimmobspawners.xp_tank": "XP Tank",
+  "block.dimmobspawners.xp_tap": "XP Tap",
+  "fluid.dimmobspawners.liquid_xp": "Liquid XP",
+  "fluid_type.dimmobspawners.liquid_xp": "Liquid XP",
+  "block.dimmobspawners.loot_chest": "Spawner Loot Chest",
+  "container.dimmobspawners.loot_chest": "Loot Chest"
+}

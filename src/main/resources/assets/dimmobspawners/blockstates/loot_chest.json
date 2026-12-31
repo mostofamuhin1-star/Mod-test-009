@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dimmobspawners:block/loot_chest"
+    },
+    "facing=south": {
+      "model": "dimmobspawners:block/loot_chest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dimmobspawners:block/loot_chest",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "dimmobspawners:block/loot_chest",
+      "y": 90
+    }
+  }
+}

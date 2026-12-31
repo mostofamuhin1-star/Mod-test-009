@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "dimmobspawners:mob_spawner_normal",
+    "dimmobspawners:mob_spawner_custom",
+    "dimmobspawners:mob_spawner_all",
+    "dimmobspawners:xp_tank",
+    "dimmobspawners:xp_tap",
+    "dimmobspawners:loot_chest"
+  ]
+}
